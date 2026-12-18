@@ -1,0 +1,168 @@
+body {
+  background-color: #0B0B14;
+  color: white;
+  font-family: 'Manrope', sans-serif;
+}
+h1, h2, h3 {
+  font-family: 'Unbounded', sans-serif;
+}
+h2 {
+  text-align: center;
+  font-size: 30px;
+  margin-top: 70px;
+}
+
+.up {
+  background-color: #0B0B14;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  border-bottom: 1px solid gray;
+}
+.link {
+  margin: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.logo {
+  text-align: center;
+  font-size: 40px;
+  margin-top: 50px;
+}
+
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.sizetext1 {
+  width: 500px;
+  margin-right: 40px;
+}
+.blueh1 {
+  color: aqua;
+  font-size: 16px;
+}
+.bigh1 {
+  font-size: 38px;
+}
+.greytext {
+  font-size: 18px;
+  color: #B4B5C8;
+}
+.zal-img {
+  width: 500px;
+  height: 350px;
+  border-radius: 20px;
+}
+
+
+.knopka {
+  color: aqua;
+  font-size: 18px;
+  margin-right: 30px;
+  text-decoration: none;
+}
+
+
+.reklama {
+  background-color: #8B5CF6;
+  width: 700px;
+  margin: 60px auto 0 auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card {
+  width: 250px;
+  border: 1px solid gray;
+  border-radius: 20px;
+  padding: 15px;
+  margin: 10px;
+}
+.card img {
+  width: 250px;
+  height: 170px;
+}
+.card p {
+  color: #B4B5C8;
+}
+
+
+table {
+  width: 700px;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+td, th {
+  border: 1px solid white;
+  padding: 10px;
+}
+
+
+form {
+  width: 500px;
+  margin: 0 auto;
+}
+
+
+iframe {
+  display: block;
+  margin: 0 auto;
+}
+
+
+.spisok {
+  width: 700px;
+  margin: 0 auto;
+  color: #B4B5C8;
+}
+dt {
+  color: aqua;
+  font-size: 19px;
+  margin-top: 20px;
+}
+
+
+footer {
+  margin-top: 80px;
+  padding: 20px 50px;
+  border-top: 1px solid gray;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+footer a {
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+}
+.footer-logo {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 20px;
+}
+
+
+.osobennosti {
+  width: 700px;
+  margin: 0 auto;
+  font-size: 18px;
+  color: #B4B5C8;
+}
+.osobennosti li {
+  list-style-type: "✦  ";
+  margin-bottom: 20px;
+}
+.osobennosti b {
+  color: aqua;
+}
